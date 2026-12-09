@@ -54,8 +54,7 @@ leading a **7-person development team** building a scholarship discovery platfor
 
 `7-person dev team` · `4 core pipeline stages`
 
-### [cuda vision · gpu programming]([(https://github.com/WyattVO/CudaVision)])
-
+### [cuda vision · gpu programming](https://github.com/WyattVO/CudaVision)
 `cuda` · `c++` · `gpu programming` · `computer vision`
 
 co-leading a **40+ student initiative** focused on GPU programming and computer vision. collaborating with the project manager to structure learning objectives, coordinate weekly sessions, and develop hands-on materials covering CUDA implementation and GPU optimization.
