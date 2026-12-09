@@ -54,7 +54,7 @@ leading a **7-person development team** building a scholarship discovery platfor
 
 `7-person dev team` · `4 core pipeline stages`
 
-### [cuda vision · gpu programming]([https://github.com/hthu0504](https://github.com/WyattVO/CudaVision))
+### [cuda vision · gpu programming]([(https://github.com/WyattVO/CudaVision)])
 
 `cuda` · `c++` · `gpu programming` · `computer vision`
 
